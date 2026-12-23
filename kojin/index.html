@@ -80,7 +80,7 @@ svg text{fill:var(--mut);font-size:10px}
 .ab dl{display:grid;grid-template-columns:7em 1fr;gap:6px 8px;font-size:.88rem;margin:0}.ab dt{color:var(--mut)}.ab dd{margin:0}
 .ab a{color:var(--ac)}.ab ul{margin:6px 0 2px;padding-left:1.3em;font-size:.86rem;color:var(--mut)}.ab li{margin:4px 0}
 .ad-box{background:var(--cd);border:1px solid var(--ln);border-radius:10px;padding:14px;margin-bottom:12px;text-align:center;overflow-x:auto}
-.ad-box:empty{display:none}
+.ad-box:empty{display:none}.ad-box p{margin:0 0 10px;font-size:.88rem;text-align:left}.ad-box a{display:block;border:1.5px solid var(--ac);color:var(--ac);border-radius:8px;padding:11px 10px;font-weight:700;text-decoration:none;line-height:1.5}.ad-box img{display:block}
 .ad-box::before{content:"PR・" attr(data-title);display:block;font-size:.8rem;color:var(--mut);margin-bottom:8px}
 .sb{background:var(--cd);border-bottom:1px solid var(--ln)}
 .sb div{max-width:640px;margin:0 auto;padding:9px 14px;display:flex;justify-content:space-between;align-items:center}
@@ -144,12 +144,14 @@ select{font:inherit;font-size:.95rem;padding:8px 10px;border:1px solid var(--ln)
 <section class="card" id="s-wall"><h2>壁チェック</h2><div id="v-wall"></div></section>
 <section class="card" id="s-ao"><h2>青色申告で、どのくらい変わる?</h2><div id="v-ao"></div></section>
 <!-- 広告枠1:青色申告の比較の直後。A8のタグを、下のdivの中にそのまま貼る(JS経由にしない)。空の間は自動で非表示 -->
-<div class="ad-box" data-title="青色申告をはじめる方へ"></div>
+<div class="ad-box" data-title="青色申告をはじめる方へ"><p>日々の帳簿づけから、青色申告に必要な書類の作成まで、ブラウザでできる会計ソフトです。</p><a href="https://px.a8.net/svt/ejp?a8mat=4BIXKJ+ECSF9M+35XE+609HU" rel="nofollow">やよいの青色申告オンライン</a>
+<img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BIXKJ+ECSF9M+35XE+609HU" alt=""></div>
 <section class="card" id="s-chart"><h2>利益と手取りのグラフ</h2><div id="v-chart"></div></section>
 <section class="card" id="s-be"><h2>損する区間と、元に戻る利益</h2><div id="v-be"></div></section>
 <section class="card" id="s-table"><h2>利益別の早見表</h2><div class="sc" id="v-table"></div></section>
 <!-- 広告枠2:早見表の下。空の間は自動で非表示 -->
-<div class="ad-box" data-title="確定申告の準備に"></div>
+<div class="ad-box" data-title="確定申告の準備に"><p>帳簿づけから、確定申告の書類の作成まで対応した、個人事業主向けのソフトです。</p><a href="https://px.a8.net/svt/ejp?a8mat=4BIXKJ+DIFBEY+4JGQ+BZ8OY" rel="nofollow">はじめてでも安心のサポート体制 マネーフォワード クラウド確定申告</a>
+<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BIXKJ+DIFBEY+4JGQ+BZ8OY" alt=""></div>
 
 <details class="card" id="setbox"><summary>詳細設定(数字を変える)</summary><div id="set"></div></details>
 <section class="card"><b>表示する項目</b><p class="mut" style="margin:2px 0 8px">いらない項目はタップで非表示にできます。</p><div class="chips" id="chips"></div></section>
@@ -214,11 +216,11 @@ select{font:inherit;font-size:.95rem;padding:8px 10px;border:1px solid var(--ln)
 <dt>運営者</dt><dd>ちいさなツール工房</dd>
 <dt>お問い合わせ</dt><dd>不具合やご意見は、<a href="https://note.com/zero_kobo/n/n889fe733ea50" target="_blank" rel="noopener noreferrer">解説記事(note)</a>のコメント欄にお寄せください。</dd>
 <dt>運営者のnote</dt><dd><a href="https://note.com/zero_kobo" target="_blank" rel="noopener noreferrer">note.com/zero_kobo</a></dd>
-<dt>最終更新</dt><dd>2026年11月13日</dd>
+<dt>最終更新</dt><dd>2026年12月23日</dd>
 </dl>
 
 <h2>広告について</h2>
-<p>当サイトは、アフィリエイトプログラム(A8.netなど)による広告を掲載することがあります。広告を掲載する場合は「PR」と表示します。紹介する商品やサービスは、内容を確認したうえで選びます。</p>
+<p>当サイトは、アフィリエイトプログラム(A8.netなど)による広告を掲載しています。広告には「PR」と表示します。リンクから申し込みがあると、運営者に報酬が入ることがあります。紹介する商品やサービスは、内容を確認したうえで選びます。</p>
 
 <h2>プライバシーポリシー</h2>
 <ul>
